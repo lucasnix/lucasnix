@@ -6,7 +6,7 @@
 
 # Hi, I'm Lucas 👋
 
-### Software Engineer · Full-Stack Development · Product Engineering
+### Senior Software Engineer · Full-Stack Development · Product Engineering
 
 Building software products, scalable web applications and digital experiences that solve real-world business problems.
 
@@ -157,9 +157,12 @@ Digital self-service experiences connecting physical businesses with modern web 
 
 ## 💼 Professional Background
 
-**Software Engineer — BIREME / PAHO**
+**Senior Software Engineer — BIREME / PAHO / WHO | 2023–2025**
 
-Previously worked in software engineering at BIREME, part of the Pan American Health Organization (PAHO), contributing to software development in an international organizational environment.
+- Developed and maintained 150+ public-health websites, working end to end across frontend, backend, databases and servers.
+- Built custom WordPress themes, plugins and Gutenberg blocks in React.
+- Implemented AI-powered automated search in [DeCS Finder](https://decsfinderia.bvsalud.org/en/), a public tool for finding standardized health terms.
+- Contributed to the deployment of an LLM-based application that partly automated clinical checklists.
 
 Today, I combine that professional experience with independent product development, building and delivering digital solutions for real businesses.
 
@@ -184,7 +187,7 @@ I'm interested in joining international engineering teams where I can contribute
 
 <div align="center">
 
-<a href="mailto:lucasniix@gmail.com">
+<a href="mailto:lucas.dvlpr@gmail.com">
 <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/lucas-ramos-8187b433/">
