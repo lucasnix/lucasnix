@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:9333EA&height=200&section=header&text=Lucas%20Ramos&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:9333EA&height=200&section=header&text=Lucas%20Ramos&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full-Stack%20Software%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
 # Hi, I'm Lucas 👋
 
-### Senior Software Engineer · Full-Stack Development · Product Engineering
+### Senior Full-Stack Software Engineer · React, TypeScript, Node.js, PHP, WordPress · AI Integration
 
 Building software products, scalable web applications and digital experiences that solve real-world business problems.
 
@@ -22,7 +22,7 @@ Building software products, scalable web applications and digital experiences th
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-📍 Punta Cana, Dominican Republic · 🌎 Open to Remote Opportunities Worldwide
+📍 Punta Cana, Dominican Republic · 🌎 Open to Remote, Hybrid or On-site Roles and Relocation
 
 </div>
 
@@ -30,13 +30,13 @@ Building software products, scalable web applications and digital experiences th
 
 ## 🚀 About Me
 
-I'm a Software Engineer focused on building practical, business-oriented software.
+I'm a Senior Full-Stack Software Engineer focused on building practical, business-oriented software.
 
 My experience combines frontend and backend development, database architecture, UI/UX, automation, and product development.
 
 I enjoy transforming complex business requirements into functional digital products — from the first interface to database architecture, integrations, and production deployment.
 
-Currently developing digital products and business automation solutions at **Clic Pic**, including SaaS platforms, restaurant management systems, interactive digital menus, and touchscreen self-service experiences.
+Currently developing digital products and business automation solutions at **Clic Pic Web**, including SaaS platforms, restaurant management systems, interactive digital menus, and touchscreen self-service experiences.
 
 **My approach:** Think like an engineer. Build like a product developer. Solve problems like a business partner.
 
@@ -157,6 +157,10 @@ Digital self-service experiences connecting physical businesses with modern web 
 
 ## 💼 Professional Background
 
+**Founder & Senior Full Stack Software Engineer — Clic Pic Web | 2026–Present**
+
+- Designed and developed a multilingual web platform with a client portal, project administration and lead management, using React, TypeScript, Vite, Supabase and PostgreSQL.
+
 **Senior Software Engineer — BIREME / PAHO / WHO | 2023–2025**
 
 - Developed and maintained 150+ public-health websites, working end to end across frontend, backend, databases and servers.
@@ -164,7 +168,16 @@ Digital self-service experiences connecting physical businesses with modern web 
 - Implemented AI-powered automated search in [DeCS Finder](https://decsfinderia.bvsalud.org/en/), a public tool for finding standardized health terms.
 - Contributed to the deployment of an LLM-based application that partly automated clinical checklists.
 
-Today, I combine that professional experience with independent product development, building and delivering digital solutions for real businesses.
+**Earlier roles**
+
+- Senior Software Engineer — Orangefox Tecnologia da Informação | 2022–2023
+- Multi-Disciplined Language Analyst (API development) — Talking About Korea | 2021–2023
+- Full Stack Engineer — V4 Company | 2019–2020
+- Senior Information Security Analyst — Strong Security | 2017–2018
+
+**Education:** Bachelor's Degree in Information Systems, Universidade do Estado de Mato Grosso (UNEMAT) | 2018–2022
+
+**Languages:** Portuguese, English and Spanish (fluent)
 
 ---
 
@@ -179,7 +192,7 @@ I'm interested in joining international engineering teams where I can contribute
 - Database architecture and application security.
 - Frontend performance and user experience.
 
-**Open to remote opportunities, international teams, and challenging engineering projects.**
+**Open to remote, hybrid or on-site roles, relocation, and international teams.**
 
 ---
 
