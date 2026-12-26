@@ -126,7 +126,7 @@ Digital self-service experiences connecting physical businesses with modern web 
 
 ### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=nodejs,python,php,supabase,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,php,supabase,postgres&theme=dark" />
 
 ### Cloud, DevOps & Tools
 
@@ -145,7 +145,7 @@ Digital self-service experiences connecting physical businesses with modern web 
 | Area | Focus |
 |---|---|
 | Frontend | React, Next.js, TypeScript, JavaScript |
-| Backend | Node.js, Python, PHP, REST APIs |
+| Backend | Node.js, PHP, REST APIs |
 | Database | PostgreSQL, Supabase, database design |
 | Security | Authentication, authorization, access policies |
 | DevOps | Docker, AWS, GitHub Actions, deployment |
@@ -175,7 +175,10 @@ Digital self-service experiences connecting physical businesses with modern web 
 - Full Stack Engineer — V4 Company | 2019–2020
 - Senior Information Security Analyst — Strong Security | 2017–2018
 
-**Education:** Bachelor's Degree in Information Systems, Universidade do Estado de Mato Grosso (UNEMAT) | 2018–2022
+**Education:**
+
+- Master's Degree in Information Engineering, Universidade Federal do ABC (UFABC) | 2023–2026
+- Bachelor's Degree in Information Systems, Universidade do Estado de Mato Grosso (UNEMAT) | 2018–2022
 
 **Languages:** Portuguese, English and Spanish (fluent)
 
